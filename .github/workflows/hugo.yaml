@@ -42,7 +42,7 @@ jobs:
             "https://github.com/sass/dart-sass/releases/download/${SASS_VERSION}/dart-sass-${SASS_VERSION}-linux-x64.tar.gz"
           sudo tar -xzf /tmp/dart-sass.tar.gz -C /opt
           echo "/opt/dart-sass" >> "$GITHUB_PATH"
-          /opt/dart-sass/dart-sass --version
+          /opt/dart-sass/sass --version
       - name: Checkout
         uses: actions/checkout@v5
         with:
