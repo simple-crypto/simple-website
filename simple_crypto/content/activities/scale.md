@@ -27,7 +27,6 @@ Trainings consist in a mix of theoretical sessions and exercises. Reference mate
 <!--
     - For students without company affiliation: 400 EUR (registrations for students open on August 1st).
 -->
-
     (Fees includes access to the training and training materials, lunch and
     coffee breaks.)
 <!--
