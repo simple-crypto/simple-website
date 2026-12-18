@@ -24,11 +24,11 @@ Trainings consist in a mix of theoretical sessions and exercises. Reference mate
 * Fees (VAT excl.):
     - For bronze and higher-level members: 2 free tickets and 2000 EUR per additional attendee.
     - For non bronze or higher-level members: 3500 EUR per attendee.
+    (Fees includes access to the training and training materials, lunch and
+    coffee breaks.)
 <!--
     - For students without company affiliation: 400 EUR (registrations for students open on August 1st).
 -->
-    (Fees includes access to the training and training materials, lunch and
-    coffee breaks.)
 <!--
     (For Belgian-located members and attendees, we additionally
     charge the VAT.)
