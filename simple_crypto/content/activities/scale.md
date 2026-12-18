@@ -20,7 +20,7 @@ Trainings consist in a mix of theoretical sessions and exercises. Reference mate
 * Date: May 31 - June 2, 2027.
 * Venue: Martin’s Louvain-la-Neuve (rue de l'Hocaille 1, 1348 Ottignies-Louvain-la-Neuve, Belgium)
 * Maximum number of participants: 20 (registration on a first-come, first-served basis).
-* Registration dates: TBA ([contact us to receive updates](mailto:info@simple-crypto.dev)).
+* Registration are [open](mailto:info@simple-crypto.dev?suject=scale%20registration).
 * Fees (VAT excl.):
     - For bronze and higher-level members: 2 free tickets and 2000 EUR per additional attendee.
     - For non bronze or higher-level members: 3500 EUR per attendee.
