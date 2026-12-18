@@ -21,14 +21,17 @@ Trainings consist in a mix of theoretical sessions and exercises. Reference mate
 * Venue: Martin’s Louvain-la-Neuve (rue de l'Hocaille 1, 1348 Ottignies-Louvain-la-Neuve, Belgium)
 * Maximum number of participants: 20 (registration on a first-come, first-served basis).
 * Registration dates: TBA ([contact us to receive updates](mailto:info@simple-crypto.dev)).
-* Fees: TBA
-<!--
+* Fees (VAT excl.):
     - For bronze and higher-level members: 2 free tickets and 2000 EUR per additional attendee.
     - For non bronze or higher-level members: 3500 EUR per attendee.
+<!--
     - For students without company affiliation: 400 EUR (registrations for students open on August 1st).
+-->
 
     (Fees includes access to the training and training materials, lunch and
-    coffee breaks. For Belgian-located members and attendees, we additionally
+    coffee breaks.)
+<!--
+    (For Belgian-located members and attendees, we additionally
     charge the VAT.)
 -->
 * Contact for registration and information: [info@simple-crypto.dev](mailto:info@simple-crypto.dev).
